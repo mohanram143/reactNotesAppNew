@@ -1,0 +1,205 @@
+
+*{
+  padding:0%;
+  margin:0%;
+}
+body{
+         background: #333379;
+}
+div.allContainer{
+  display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   
+    background: #202060;
+    color: wheat;
+    margin: 100px 542px
+    border-radius: 10px;
+    padding: 10px 0;
+    width: 302px;
+    margin-top: 54px;
+    margin-left: 200px;
+    border-radius: 15px;
+    margin-left: 557px;
+}
+div.searchinput input{
+    margin-left: 557px;
+    width: 222px;
+    height: 30px;
+    position: relative;
+    border-radius: 10px;
+    padding-left: 28px;
+    font-size: 1em;
+
+}
+
+
+div.allContainer {
+    height: 301px;
+    display: grid;
+    min-height: 100%;
+
+}
+ div.searchinput input{
+    height: 22px;
+    padding-left: 35px;
+    border-radius: 7px;
+    border: none;
+
+}
+div.allButtons button svg{
+      height: 20px;
+    width: 30px;
+      background: #202060;
+      color:white;
+   
+}
+div.allButtons button{
+    background: #202060;
+}
+
+div.allButtons {
+    display: flex;
+    justify-content: space-around;
+}
+div.allContainer input{
+    padding: 6PX 18PX;
+    margin-bottom: 12px;
+    margin-left: 10px;
+    border-radius: 6px;
+    border: none;
+
+}
+div.allContainer h1{
+      margin-top: 10px;
+    margin-bottom: 10px;
+
+}
+textarea.textArea{
+  
+    width: 214px;
+    height: 60px;
+    margin-bottom: 12px;
+}
+div.textAreaContainer button svg{
+    display: flex;
+    font-size: x-large;
+    background: yellow;
+}
+div.textAreaContainer button{
+  margin-left: 196px;
+    margin-top: -22px;
+    color: green
+}
+div.textAreaContainer button svg{
+      display: flex;
+    font-size: x-large;
+    background: #1cfd94;
+    color:white;
+}
+main div div.displayContainer{
+      display: flex;
+    background: blueviolet;
+    font-size: 2rem;
+    color: wheat;
+    padding: 10px 20px;
+    margin-top: 30px;
+}
+/* Main container to align items side by side */
+main div{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+}
+
+/* Display container */
+main div div.displayContainer{
+    display: flex;
+    align-items: center;
+    gap: 12px; /* space between text and icons */
+    font-size: 1.5rem;
+    width: fit-content;
+    border-radius: 15px;
+    padding: 10px 18px;
+    margin-top: 20px;
+}
+
+
+main div div.displayContainer:nth-child(5n+1){
+    background: #ce0f0f;
+    color: wheat;
+}
+
+main div div.displayContainer:nth-child(5n+2){
+    background: #1e90ff;
+    color: white;
+}
+
+main div div.displayContainer:nth-child(5n+3){
+    background: #28a745;
+    color: white;
+}
+
+main div div.displayContainer:nth-child(5n+4){
+    background: #ff5733;
+    color: white;
+}
+
+main div div.displayContainer:nth-child(5n+5){
+    background: #6f42c1;
+    color: white;
+}
+
+
+div.buttonContainer{
+    display: flex;
+    gap: 10px;
+    margin-left: 10px;
+}
+
+/* Buttons */
+div.buttonContainer button{
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 5px;
+}
+
+/* Icons */
+div.buttonContainer button svg{
+    font-size: 1.6rem;
+}
+div.allContainer{
+      padding-left: 50px;
+}
+}
+
+@media (max-width:600px){
+      margin-left: 10px;
+    width: 303px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media(min-width:601px)and (max-width:992px){
+      margin-left: 201px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media(min-width:992px){
+      margin-left: 547px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* 
+element.style {
+    height: 201px;
+    display: grid;
+    min-height: 100%;
+} */
